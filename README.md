@@ -2,7 +2,7 @@
 
 ###
 
-<h4 align="left">I'm a Full Stack Developer 🧑‍💻</h4>
+<h4 align="left">I'm a Full Stack Engineer 🧑‍💻</h4>
 
 ###
 
